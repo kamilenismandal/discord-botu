@@ -1,42 +1,32 @@
 # Discord Botu
 
-Kişisel kullanım için hazırlanmış bir Discord botu.
+Sunucuda birkaç basit komuta cevap veren küçük bir Discord botu.
 
-## Kullanmadan önce
+## Kurulum
 
-> [!TIP]
-> Discord Developer Portal üzerinden bir uygulama ve bot oluşturun. Bot tokenini `.env` dosyasına `DISCORD_BOT_TOKEN=<tokeniniz>` şeklinde ekleyin. Botu `bot` ve `applications.commands` yetki kapsamlarıyla sunucunuza davet edin.
+[Discord Developer Portal](https://discord.com/developers/applications) üzerinden bir uygulama oluşturup bot tokeninizi alın. Proje dizininde `.env` adlı bir dosya oluşturun:
 
-Botumuz Discord ile konuşurken kim olduğunu söylemek için bu tokeni kullanır. Tokeninizi başkalarıyla paylaşmayın.
+```env
+DISCORD_BOT_TOKEN=buraya_tokeninizi_yazin
+```
 
-[uv](https://docs.astral.sh/uv/) kuruluysa botu şu şekilde çalıştırabilirsiniz:
+Botu sunucunuza davet ederken `bot` ve `applications.commands` kapsamlarını seçin. Tokeninizi paylaşmayın veya repoya eklemeyin.
+
+[uv](https://docs.astral.sh/uv/) ile bağımlılıkları kurup botu başlatın:
 
 ```sh
 uv sync
 uv run python main.py
 ```
 
-Komutların Discord'da görünmesi biraz zaman alabilir.
+Slash komutlarının Discord'da görünmesi biraz zaman alabilir.
 
-> [!WARNING]
-> Geçmişte asla API anahtarı sızdırmadık, sızdırdığımızı söyleyenlere itibar etmeyiniz.
+## Neler yapıyor?
 
-## Kullandıktan sonra
+- `/ping` — Botun çevrimiçi olduğunu kontrol eder.
+- `/surprise` — Küçük bir sürpriz gönderir.
 
-Hayatınızın kalitesinin arttığını hissedeceksiniz.
-
-## Komutlar
-
-Komutlarımız şu şekildedir:
-
-- `/ping`
-- `/surprise`
-
-Şu anlık az gelebilir, fakat gelecekte minimalizmin önemini anlayacaksınız.
-
-## Yapanlar
-
-Bu proje, Kamil Enis Mandal tarafından hazırlanmıştır.
+Şimdilik bu kadar. Belki bir gün daha fazla komut eklenir.
 
 > [!NOTE]
 > http://ralite.dev/ctf
