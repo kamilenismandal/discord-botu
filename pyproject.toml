@@ -1,0 +1,6 @@
+[project]
+name = "discord-botu"
+version = "0.1.0"
+description = "Kişisel kullanım için basit bir Discord botu."
+requires-python = ">=3.10"
+dependencies = ["discord.py>=2.0", "python-dotenv>=1.0"]
