@@ -17,6 +17,16 @@ class Bot(discord.Client):
 bot = Bot()
 
 
+@bot.tree.command(description="Botun çalışıp çalışmadığını kontrol et.")
+async def ping(interaction: discord.Interaction) -> None:
+    await interaction.response.send_message("Pong!")
+
+
+@bot.tree.command(description="Küçük bir sürpriz.")
+async def surprise(interaction: discord.Interaction) -> None:
+    await interaction.response.send_message("https://www.youtube.com/watch?v=XNQhDl4a9Ko")
+
+
 @bot.event
 async def on_ready() -> None:
     print(f"{bot.user} olarak giriş yapıldı.")
