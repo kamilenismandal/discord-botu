@@ -25,6 +25,7 @@ Slash komutlarının Discord'da görünmesi biraz zaman alabilir.
 
 - `/ping` — Botun çevrimiçi olduğunu kontrol eder.
 - `/surprise` — Küçük bir sürpriz gönderir.
+- `/selam` — Bottan bir selam alır.
 
 Şimdilik bu kadar. Belki bir gün daha fazla komut eklenir.
 

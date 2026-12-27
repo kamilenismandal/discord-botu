@@ -27,6 +27,11 @@ async def surprise(interaction: discord.Interaction) -> None:
     await interaction.response.send_message("https://www.youtube.com/watch?v=XNQhDl4a9Ko")
 
 
+@bot.tree.command(description="Bottan bir selam al.")
+async def selam(interaction: discord.Interaction) -> None:
+    await interaction.response.send_message("Selam!")
+
+
 @bot.event
 async def on_ready() -> None:
     print(f"{bot.user} olarak giriş yapıldı.")
